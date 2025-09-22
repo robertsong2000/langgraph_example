@@ -7,9 +7,15 @@
 ```
 langgraph_example/
 ├── langgraph_example.py      # 主要的示例代码
-├── simple_example.py         # 简化版示例
-├── test_context.py           # 上下文保存测试
-├── enhanced_context_demo.py  # 增强版上下文演示
+├── simple_example.py           # 简化版示例
+├── test_context.py             # 上下文保存测试
+├── enhanced_context_demo.py    # 增强版上下文演示
+├── simple_multi_agent_demo.py    # 简单多Agent演示
+├── multi_agent_qwen_demo.py    # 多Agent系统演示(Qwen版)
+├── multi_agent_demo.py         # 多Agent系统演示(OpenAI版)
+├── advanced_multi_agent_demo.py # 高级多Agent演示
+├── LANGGRAPH_LANGCHAIN_GUIDE.md # LangGraph与LangChain关系指南
+└── MULTI_AGENT_GUIDE.md        # 多Agent系统实现指南
 ├── requirements.txt          # 项目依赖
 ├── README.md                # 项目说明
 ├── .env.example             # 环境变量示例
@@ -64,12 +70,12 @@ QWEN_MODEL=qwen-turbo
 - **OpenAI**: gpt-3.5-turbo, gpt-4, gpt-4-turbo, gpt-4o 等
 - **Qwen**: qwen-turbo, qwen-plus, qwen-max 等
 
-### 3. 运行示例
+### 运行示例
 ```bash
 # 运行完整示例（支持OpenAI和Qwen）
 python langgraph_example.py
 
-# 运行简化示例
+# 运行简化版示例（仅Qwen）
 python simple_example.py
 
 # 运行上下文保存测试
@@ -77,6 +83,15 @@ python test_context.py
 
 # 运行增强版上下文演示
 python enhanced_context_demo.py
+
+# 运行简单多Agent演示
+python simple_multi_agent_demo.py
+
+# 运行完整多Agent演示（Qwen版）
+python multi_agent_qwen_demo.py
+
+# 多Agent系统演示
+python multi_agent_qwen_demo.py
 ```
 
 ## 使用示例
@@ -123,6 +138,7 @@ python enhanced_context_demo.py
 4. **可视化调试**: 自动生成执行流程图
 5. **异步执行**: 提高系统响应速度和效率
 6. **上下文管理**: 支持多线程独立上下文和对话历史保存
+7. **多Agent系统**: 支持构建协作式和竞争式多Agent工作流
 
 ## 适用场景
 
@@ -140,6 +156,7 @@ python enhanced_context_demo.py
 4. **错误处理**: 如何构建健壮的容错机制
 5. **性能优化**: 如何提高工作流的执行效率
 6. **上下文管理**: 如何实现对话历史的保存和恢复
+7. **多Agent协作**: 如何设计和实现多Agent协作系统
 
 ## 扩展建议
 
@@ -149,6 +166,7 @@ python enhanced_context_demo.py
 4. **多智能体协作**: 实现多个代理的协调工作
 5. **监控和日志**: 添加详细的执行日志和性能监控
 6. **持久化存储**: 将上下文保存到数据库，支持长期记忆
+7. **智能Agent网络**: 构建自主协作的智能Agent生态系统
 
 ## 注意事项
 
